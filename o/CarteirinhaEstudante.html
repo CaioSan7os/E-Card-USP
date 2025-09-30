@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e-Card USP</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card-container {
+            background: linear-gradient(180deg, #f39c12 0%, #e67e22 100%);
+            width: 100%;
+            max-width: 400px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .card-header {
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .card-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .barcode {
+            width: 40px;
+            height: 40px;
+            background: repeating-linear-gradient(
+                90deg,
+                #000 0px,
+                #000 2px,
+                transparent 2px,
+                transparent 4px
+            );
+        }
+
+        .menu-icon {
+            font-size: 24px;
+            color: #2c3e50;
+            cursor: pointer;
+        }
+
+        .usp-logo {
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .usp-logo h1 {
+            font-size: 72px;
+            font-weight: 900;
+            color: #2c3e50;
+            letter-spacing: -5px;
+            text-shadow: 3px 3px 0px rgba(0, 0, 0, 0.1);
+            margin-bottom: 5px;
+        }
+
+        .usp-subtitle {
+            font-size: 14px;
+            color: #2c3e50;
+            font-weight: 600;
+        }
+
+        .student-label {
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            color: #2c3e50;
+            margin: 20px 0 15px 0;
+        }
+
+        .photo-container {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+
+        .photo {
+            width: 200px;
+            height: 240px;
+            background: white;
+            border: 3px solid #2c3e50;
+            overflow: hidden;
+        }
+
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .student-info {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .student-name {
+            font-size: 22px;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+
+        .student-id {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        .faculty {
+            font-size: 16px;
+            color: #2c3e50;
+            font-weight: 600;
+            line-height: 1.4;
+            margin-bottom: 15px;
+        }
+
+        .degree {
+            font-size: 18px;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        .qr-container {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+
+        .qr-code {
+            width: 180px;
+            height: 180px;
+            background: white;
+            border: 3px solid #2c3e50;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .qr-pattern {
+            width: 90%;
+            height: 90%;
+            background: 
+                linear-gradient(0deg, #000 25%, transparent 25%),
+                linear-gradient(90deg, #000 25%, transparent 25%),
+                linear-gradient(180deg, #000 25%, transparent 25%),
+                linear-gradient(270deg, #000 25%, transparent 25%);
+            background-size: 20px 20px;
+            background-position: 0 0, 0 0, 10px 10px, 10px 10px;
+        }
+
+        .expiry {
+            text-align: center;
+            font-size: 13px;
+            color: #2c3e50;
+            padding: 20px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="card-container">
+        <div class="card-header">
+            <div class="card-title">e-Card</div>
+            <div style="display: flex; gap: 15px; align-items: center;">
+                <img src="accets/barcode-removebg-preview.png" width='65' height='40'%3E%3Crect fill='%23e0e0e0' width='60' height='40'/%3E%3Ctext x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999' font-family='Arial' font-size='8'%3EBarcode%3C/text%3E%3C/svg%3E" alt="Barcode" style="width: 40px; height: 40px; object-fit: cover;">
+                <div class="menu-icon">⋮</div>
+            </div>
+        </div>
+
+        <div class="usp-logo">
+            <h1>USP</h1>
+            <div class="usp-subtitle">Universidade de São Paulo</div>
+        </div>
+
+        <div class="student-label">ALUNO</div>
+
+        <div class="photo-container">
+            <div class="photo">
+                <img src="accets/Image (24).jpg" width='200' height='240'%3E%3Crect fill='%23e0e0e0' width='200' height='240'/%3E%3Ctext x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999' font-family='Arial' font-size='16'%3EFoto 3x4%3C/text%3E%3C/svg%3E" alt="Foto do aluno">
+            </div>
+        </div>
+
+        <div class="student-info">
+            <div class="student-name">Caio Santos</div>
+            <div class="student-id">15843674</div>
+            <div class="faculty">Faculdade de Economia, Administração,<br>Contabilidade e Atuária</div>
+            <div class="degree">GRADUAÇÃO</div>
+        </div>
+
+        <div class="qr-container">
+            <div class="qr-code">
+                <img src="accets/qr.png" width='180' height='180'%3E%3Crect fill='%23fff' width='180' height='180'/%3E%3Ctext x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999' font-family='Arial' font-size='14'%3EQR Code%3C/text%3E%3C/svg%3E" alt="QR Code" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+
+        <div class="expiry">Código QR expira em 30/09/2025 23:59</div>
+    </div>
+</body>
+</html>
